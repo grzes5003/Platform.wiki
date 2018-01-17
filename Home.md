@@ -1,5 +1,7 @@
 # SesjaWarrior
 ### Description
+Gra którego głównym protagonistą jest student starający dotrzeć na egzamin. Niestety sytuacja komunikacyjna mu tego nie ułatwia i musi skakać między platformami by dotrzeć na czas.
+
 Gra platformowa realizowana przez Grzegorza Kulińskiego na przedmiot Podstawy Informatyki. Program napisany w C++ wraz z bibliotekami SFML (https://www.sfml-dev.org/). 
 ### Installation
 W katalogu [SesjaWarrior](https://github.com/grzes5003/Platform/tree/master/SesjaWarrior) jest zawarty gotowy program razem z plikiem exe i bibliotekami potrzebnymi do prawidłowego działania programu. 
