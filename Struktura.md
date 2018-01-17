@@ -23,4 +23,11 @@ Zawiera takie parametry jak parametr `isPhysical`, `isStatic`, `position`.
 ### Object
 Klasa dziedzicząca z `Ridigbody`. Każdy obiekt w grze jest instancją tej klasy.
 
-###  
+### Physic
+Klasa odpowiedzialna za symulowanie fizyki w grze. Zawiera statyczne metody takie jak `static void simulate`, `static int collision`. Nie ma swojej instancji nigdzie w kodzie.
+
+### Camera
+Klasa odpowidająca za ruch kamery. Zmienia pozycję wszystkich obiektów w grze by imitować ruch samej siebie.
+
+### Dialogue
+Znajdują się w niej wszystkie komunikaty później wyświetlane w grze. Kontroluje czcionki w publicznym obiekcie instacji `sf::Font`. 
