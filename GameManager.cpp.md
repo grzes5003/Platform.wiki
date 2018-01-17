@@ -1,7 +1,8 @@
 # `GameManager::gameloop()`
 Główna funkcja w programie. Zawiera instancję `sf::Window window`, czyli okno gry. Pętla gry 
-> `while( window.isOpen() ) {...}` 
-
+```c++
+> while( window.isOpen() ) {...}
+```
 jest wykonywana aż nie nadejdzie sygnał zamknięcia okna. W pętli głównymi segmentami są:
 * keyboard input
 * update physics
